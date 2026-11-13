@@ -241,6 +241,10 @@ h1, h2, h3, h4 { font-family: var(--ps-display); font-weight: 400; color: var(--
 .ps-footer .ps-wordmark-text { font-size: 26px; }
 .ps-nav { flex: 1; display: flex; justify-content: center; align-items: center; column-gap: clamp(14px, 2.2vw, 30px); row-gap: 4px; flex-wrap: wrap; }
 .ps-nav a { position: relative; font-size: 15px; font-weight: 600; color: var(--ps-ink); padding: 6px 0; white-space: nowrap; border-bottom: 2px solid transparent; }
+/* The rentals link reads the merchant's heading, up to 80 characters: cut
+   short on one line so it can't wrap the bar. Not in the phone menu, where
+   a long one wraps. */
+.ps-nav a.ps-nav-cap { max-width: 180px; overflow: hidden; text-overflow: ellipsis; }
 .ps-nav a:hover { color: var(--ps-primary); }
 /* Only the page the buyer is on is marked; no link is coloured for its words. */
 .ps-nav a.active { color: var(--ps-link); border-bottom-color: var(--ps-accent); }
@@ -306,6 +310,8 @@ body[data-menu="1"] { overflow: hidden; }
 .ps-compare { font-size: 13px; color: var(--ps-muted-2); white-space: nowrap; }
 .ps-price-from { font-size: 12px; color: var(--ps-muted); font-weight: 500; }
 .ps-card-foot { padding-top: 8px; display: flex; }
+/* A rental card's price line is a sentence, so it wraps. */
+.ps-rent .ps-price { white-space: normal; }
 .ps-card-foot:empty { display: none; }
 .ps-card-act { flex: 1; min-height: 42px; padding: 6px 12px; border-radius: 999px; background: var(--ps-primary); color: var(--ps-white); font-weight: 700; font-size: 14px; line-height: 1.2; display: flex; align-items: center; justify-content: center; gap: 8px; text-align: center; transition: filter .15s; }
 .ps-card-act:hover { filter: brightness(0.93); color: var(--ps-white); }

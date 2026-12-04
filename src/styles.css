@@ -91,6 +91,7 @@
   --sp-muted: var(--ps-muted);
   --sp-line: var(--ps-line-2);
   --sp-paper: var(--ps-paper);
+  --sp-page: var(--ps-surface);
   --sp-soft: var(--ps-surface);
   --sp-danger: var(--ps-error);
   --sp-radius: 12px;

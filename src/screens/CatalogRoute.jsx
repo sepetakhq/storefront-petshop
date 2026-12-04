@@ -156,7 +156,7 @@ export default function CatalogRoute() {
         ) : items.length === 0 ? (
           <EmptyState
             title={sale ? 'Belum ada promo saat ini' : 'Belum ada produk yang cocok'}
-            body={q ? `Tidak ada produk bernama “${q}”. Coba kata kunci lain atau pilih kategori.` : sale ? 'Promo berikutnya akan muncul di sini.' : 'Coba kategori lain atau lihat semua produk.'}
+            body={q ? `Tidak ada produk bernama “${q}”. Coba kata kunci lain atau pilih kategori.` : sale ? 'Promo berikutnya akan muncul di sini.' : rentalsLink ? null : 'Coba kategori lain atau lihat semua produk.'}
             action={
               rentalsLink ? (
                 <Link to={`/#${RENTALS_ID}`} className="ps-btn ps-btn-primary">
